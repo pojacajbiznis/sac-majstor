@@ -1,0 +1,21 @@
+{
+    "url": "https://www.google.com/maps/place/Sa%C4%8D+Majstor/@43.3212868,21.8964319,17z/data=!4m6!3m5!1s0x4755b1ec74dee115:0xb4d7da65322af9c!8m2!3d43.3177821!4d21.8999295!16s%2Fg%2F11y05yxdt4?entry=ttu&g_ep=EgoyMDI2MDEyNS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+    "name": "Sač Majstor",
+    "address": "Nikole Pašića 2, Niš 18000",
+    "phone": "066 8238888",
+    "email": null,
+    "openingHours": {
+        "Wednesday": "9AM-12AM",
+        "Thursday": "9AM-12AM",
+        "Friday": "9AM-1AM",
+        "Saturday": "10AM-1AM",
+        "Sunday": "11AM-7PM",
+        "Monday": "9AM-12AM",
+        "Tuesday": "9AM-12AM"
+    },
+    "wolt": "https://wolt.com/sr/srb/nis/restaurant/sa-majstor",
+    "glovo": "https://glovoapp.com/sr/rs/nis/stores/sac-majstor-nis",
+    "mister-d": "",
+    "instagram": "https://www.instagram.com/sacmajstor_nis/",
+    "facebook": "https://www.facebook.com/people/SA%C4%8C-Majstor/61581625787859/"
+}

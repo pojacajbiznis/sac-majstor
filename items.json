@@ -1,0 +1,266 @@
+{
+    "item_0": {
+        "key": "sac-oborok-sa-junetinom--socno-tradicionalno-meso-ispod-saca",
+        "name": "Sač oborok sa junetinom- Socno tradicionalno meso ispod sača",
+        "img": "https://imageproxy.wolt.com/assets/68ece351a9b6b722b4b8fa71",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "tortilja-sa-junetinom--junetina-sporo-pecena-ispod-saca",
+        "name": "Tortilja sa junetinom- Junetina sporo pecena ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece288fc392c8813eedc74",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "tortilja-sa-dimljenom-butkicom--tradicionalna-dimljena-butkica",
+        "name": "Tortilja sa dimljenom butkicom- tradicionalna dimljena butkica",
+        "img": "https://imageproxy.wolt.com/assets/68ece25ca9b6b722b4b8f9f5",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "sac-oborok-sa-dimljenom-butkicom-srpska-tradicionalna-dimljena-butkica-pecena-ispod-saca",
+        "name": "Sač oborok sa dimljenom butkicom-Srpska tradicionalna dimljena butkica pecena ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece332a9b6b722b4b8fa61",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "lepinja-sa-dimljenim-butkicom",
+        "name": "Lepinja sa dimljenim butkicom",
+        "img": "https://imageproxy.wolt.com/assets/68ece0b4fc392c8813eedbdd",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "sac-oborok-sa-svnjetinom-domace-pecenje-ispod-saca",
+        "name": "Sač oborok sa svnjetinom-Domace pecenje ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece315a9b6b722b4b8fa56",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "tortilja-sa-junetinom--tradicionalno-meso-sporo-peceno-ispod-saca",
+        "name": "Tortilja sa junetinom- tradicionalno meso sporo peceno ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece288fc392c8813eedc74",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "tortilja-sa-dimljenom-butkocom-+-coca-cola",
+        "name": "Tortilja sa dimljenom butkocom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece25ca9b6b722b4b8f9f5",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "lepinja-sa-svinjetnom-+-coca-cola",
+        "name": "Lepinja sa svinjetnom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece07afc392c8813eedba1",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "sac-oborok-sa-dimljenom-butkicom-+-coca-cola",
+        "name": "Sač oborok sa dimljenom butkicom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece332a9b6b722b4b8fa61",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "tortilja-sa-svinjetinom--domace-meso-spremano-ispod-saca",
+        "name": "Tortilja sa svinjetinom- domace meso spremano ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece0eafc392c8813eedbf6",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "sac-oborok-sa-junetinom--sporo-pecena-junetina-ispod-saca",
+        "name": "Sač oborok sa junetinom- Sporo pecena junetina ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece351a9b6b722b4b8fa71",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "snack-pack-junetina",
+        "name": "SNACK PACK JUNETINA",
+        "img": "https://imageproxy.wolt.com/assets/6970af5112e828789bc57521",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "lepinja-sa-junetinom--tradicionalno-pripremana-junetina-sporo-peceno-ispod-saca",
+        "name": "Lepinja sa junetinom- tradicionalno pripremana junetina sporo peceno ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece07afc392c8813eedba1",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "tortilja-sa-junetinom--tradicionalno-meso-sporo-peceno-ispod-saca",
+        "name": "Tortilja sa junetinom- tradicionalno meso sporo peceno ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece288fc392c8813eedc74",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "sac-oborok-sa-junetinom--sporo-pecena-junetina-ispod-saca",
+        "name": "Sač oborok sa junetinom- Sporo pecena junetina ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece351a9b6b722b4b8fa71",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "lepinja-sa-svinjetnom-+-coca-cola",
+        "name": "Lepinja sa svinjetnom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece07afc392c8813eedba1",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "lepinja-sa-dimljenim-butkicom-+-coca-cola",
+        "name": "Lepinja sa dimljenim butkicom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece0b4fc392c8813eedbdd",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "lepinja-sa-junetinom-+-coca-cola",
+        "name": "Lepinja sa junetinom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece07afc392c8813eedba1",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "tortilja-sa-dimljenom-butkocom-+-coca-cola",
+        "name": "Tortilja sa dimljenom butkocom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece25ca9b6b722b4b8f9f5",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "tortilja-sa-svinjetinom-+-coca-cola",
+        "name": "Tortilja sa svinjetinom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece0eafc392c8813eedbf6",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "tortilja-sa-junetinom-+-coca-cola",
+        "name": "Tortilja sa junetinom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece288fc392c8813eedc74",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "sac-oborok-sa-svnjetinom-+-coca-cola",
+        "name": "Sač oborok sa svnjetinom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece315a9b6b722b4b8fa56",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "sac-oborok-sa-dimljenom-butkicom-+-coca-cola",
+        "name": "Sač oborok sa dimljenom butkicom + Coca Cola",
+        "img": "https://imageproxy.wolt.com/assets/68ece332a9b6b722b4b8fa61",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "snack-pack-svinjetina-+-coca-cola",
+        "name": "Snack Pack svinjetina + coca cola",
+        "img": "https://imageproxy.wolt.com/assets/6970af5112e828789bc57521",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "snack-pack-dimljena-butkica-+-coca-cola",
+        "name": "Snack Pack dimljena butkica + coca cola",
+        "img": "https://imageproxy.wolt.com/assets/6970af5112e828789bc57521",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "lepinja-sa-svinjetnom--tradicionalni-sac-sendvic",
+        "name": "Lepinja sa svinjetnom- tradicionalni sač sendvič",
+        "img": "https://imageproxy.wolt.com/assets/68ece07afc392c8813eedba1",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "lepinja-sa-dimljenim-butkicom",
+        "name": "Lepinja sa dimljenim butkicom",
+        "img": "https://imageproxy.wolt.com/assets/68ece0b4fc392c8813eedbdd",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "tortilja-sa-dimljenom-butkicom--tradicionalna-dimljena-butkica",
+        "name": "Tortilja sa dimljenom butkicom- tradicionalna dimljena butkica",
+        "img": "https://imageproxy.wolt.com/assets/68ece25ca9b6b722b4b8f9f5",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "tortilja-sa-junetinom--junetina-sporo-pecena-ispod-saca",
+        "name": "Tortilja sa junetinom- Junetina sporo pecena ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece288fc392c8813eedc74",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "tortilja-sa-svinjetinom--domace-meso-spremano-ispod-saca",
+        "name": "Tortilja sa svinjetinom- domace meso spremano ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece0eafc392c8813eedbf6",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "sac-oborok-sa-svnjetinom-domace-pecenje-ispod-saca",
+        "name": "Sač oborok sa svnjetinom-Domace pecenje ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece315a9b6b722b4b8fa56",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "sac-oborok-sa-dimljenom-butkicom-srpska-tradicionalna-dimljena-butkica-pecena-ispod-saca",
+        "name": "Sač oborok sa dimljenom butkicom-Srpska tradicionalna dimljena butkica pecena ispod saca",
+        "img": "https://imageproxy.wolt.com/assets/68ece332a9b6b722b4b8fa61",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "sac-oborok-sa-junetinom--socno-tradicionalno-meso-ispod-saca",
+        "name": "Sač oborok sa junetinom- Socno tradicionalno meso ispod sača",
+        "img": "https://imageproxy.wolt.com/assets/68ece351a9b6b722b4b8fa71",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "snack-pack-svinjetina",
+        "name": "SNACK PACK SVINJETINA",
+        "img": "https://imageproxy.wolt.com/assets/6970ad7712e828789bc5746c",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "snack-pack-dimljena-butkica",
+        "name": "SNACK PACK DIMLJENA BUTKICA",
+        "img": "https://imageproxy.wolt.com/assets/6970ae7931c080cd8a6ea217",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "snack-pack-junetina",
+        "name": "SNACK PACK JUNETINA",
+        "img": "https://imageproxy.wolt.com/assets/6970af5112e828789bc57521",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "coca-cola-0.33l",
+        "name": "Coca Cola 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdf0917e84051d2226031",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "coca-cola-zero-0.33l",
+        "name": "Coca Cola zero 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdf1f17e84051d2226038",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "fanta-0.33l",
+        "name": "Fanta 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdf47fc392c8813eedafb",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "sprite-0.33l",
+        "name": "Sprite 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdf61fc392c8813eedb00",
+        "desc": ""
+    },
+    "item_41": {
+        "key": "schweppes-biter-lemon-0.33l",
+        "name": "Schweppes Biter Lemon 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdfb9fc392c8813eedb1b",
+        "desc": ""
+    },
+    "item_42": {
+        "key": "schweppes-tonic-0.33l",
+        "name": "Schweppes Tonic 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/68ecdfe517e84051d22260e6",
+        "desc": ""
+    },
+    "item_43": {
+        "key": "ultra",
+        "name": "Ultra",
+        "img": "https://imageproxy.wolt.com/assets/68ece031fc392c8813eedb84",
+        "desc": ""
+    }
+}
